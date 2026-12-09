@@ -2,7 +2,7 @@
 # Dependencies
 node_modules/
 
-# Environment variables
+# Environment variables 
 .env
 .env.*
 
@@ -11,6 +11,14 @@ dist/
 
 # Logs
 npm-debug.log*
+*.log
 
-# OS files
-.DS_Store
+# VS Code settings
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Security keys
+*.pem
