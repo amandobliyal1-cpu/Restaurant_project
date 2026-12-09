@@ -69,6 +69,7 @@ function App() {
         <AuthGuardPrompt />
       </CartProvider>
     </AuthProvider>
+    
   )
 }
 
