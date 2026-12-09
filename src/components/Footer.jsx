@@ -14,7 +14,7 @@ function Footer() {
           </div>
         </div>
 
-        <p className="text-center small mb-0">© 2025 IndiBhoj, Mumbai. All rights reserved.</p>
+        <p className="text-center small mb-0">© 2026 IndiBhoj, Mumbai. All rights reserved.</p>
       </div>
     </footer>
   )
